@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>시공간 인력사무소</title>
+    <script>
+        // Polyfill for global
+        window.global = window;
+
+        // Polyfill for Granite Native Emitter
+        if (!window.__GRANITE_NATIVE_EMITTER) {
+            window.__GRANITE_NATIVE_EMITTER = {
+                emit: function (event, data) {
+                    console.log('[Polyfill] __GRANITE_NATIVE_EMITTER.emit:', event, data);
+                }
+            };
+        }
+    </script>
+  <script type="module" crossorigin src="/assets/index-DpHD5TBo.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-DZPQ1kk3.css">
+</head>
+
+<body>
+    <div id="root"></div>
+</body>
+
+</html>

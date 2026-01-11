@@ -1,0 +1,35 @@
+{
+  "name": "chrono-works",
+  "version": "1.0.0",
+  "description": "시공간을 넘는 인력사무소 - 128가지 전생 직업 매칭",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "granite dev",
+    "build": "granite build",
+    "preview": "vite preview",
+    "deploy": "ait deploy"
+  },
+  "keywords": [
+    "appentos",
+    "mini-app",
+    "personality-test",
+    "chrono-works"
+  ],
+  "author": "User",
+  "license": "ISC",
+  "dependencies": {
+    "@apps-in-toss/framework": "1.6.2",
+    "@apps-in-toss/web-framework": "1.6.2",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  },
+  "devDependencies": {
+    "@apps-in-toss/cli": "1.6.2",
+    "@types/react": "18.2.0",
+    "@types/react-dom": "18.2.0",
+    "@vitejs/plugin-react": "^4.2.0",
+    "vite": "^5.0.0",
+    "typescript": "^5.2.2"
+  }
+}
